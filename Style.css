@@ -1,0 +1,37 @@
+
+.box{
+    width: 400px;
+    background-color: #ece0e0;
+    border-width: 1px;
+    border: 1px solid black;
+    border-radius: 10px;
+    box-shadow: 10px 10px 5px rgb(171, 119, 51);
+    overflow: hidden;
+}
+.img{
+    width: 100%;
+
+}
+.p1{
+    text-align:center;
+    padding: 10px; 
+    text-align:justify;
+}
+
+.btn{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+}
+.btn:hover{
+    background-color: red;
+}
+.pr{
+    position:absolute ;
+    left: 450px;
+    top: 8px;
+}
+
+.hg{
+    height: 260px;
+}
